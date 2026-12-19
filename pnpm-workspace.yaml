@@ -70,7 +70,7 @@ catalog:
   '@testcontainers/mysql': ^11.13.0
   '@testcontainers/postgresql': ^11.13.0
   '@testcontainers/redis': ^11.13.0
-  '@tiptap/core': 3.27.0
+  '@tiptap/core': 3.30.5
   '@tiptap/pm': 3.27.0
   '@tiptap/extension-link': 3.27.0
   '@tiptap/extension-placeholder': 3.27.0
@@ -192,7 +192,7 @@ catalog:
   ssh2: 1.15.0
   stream-json: 1.9.1
   stylelint: ^16.23.0
-  tar: 7.5.17
+  tar: 8.0.2
   testcontainers: ^11.13.0
   ts-morph: ^27.0.2
   tsdown: ^0.16.5
@@ -200,7 +200,7 @@ catalog:
   turndown: ^7.2.2
   typescript: 6.0.2
   uuid: 11.1.1
-  vite: ^8.0.2
+  vite: ^8.1.7
   vite-plugin-dts: ^4.5.4
   vite-plugin-singlefile: 2.3.3
   vitest: ^4.1.9
@@ -249,7 +249,7 @@ catalogs:
     unplugin-icons: ^23.0.1
     vite-svg-loader: 5.1.0
     vue: ^3.5.13
-    vue-i18n: ^11.4.4
+    vue-i18n: ^11.4.22
     vue-markdown-render: ^2.2.1
     vue-router: ^4.5.0
     vue-tsc: ^2.2.8
@@ -269,7 +269,7 @@ catalogs:
     eslint-plugin-storybook: ^10.1.11
     storybook: ^10.1.11
   undici-v6:
-    undici: ^6.27.0
+    undici: ^6.29.1
   undici-v7:
     undici: ^7.28.0
 
